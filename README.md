@@ -1,11 +1,11 @@
 # awesome
 
-Personal stash of links and tools I actually use.
+Things I use, build, and keep around.
 
 ## Lists
 
-- [awesome-tuis](https://github.com/rothgar/awesome-tuis)
-- [awesome-ratatui](https://github.com/ratatui/awesome-ratatui)
+- [awesome-tuis](https://github.com/rothgar/awesome-tuis) - Terminal UI projects
+- [awesome-ratatui](https://github.com/ratatui/awesome-ratatui) - Ratatui ecosystem
 
 ## Terminal
 
@@ -31,16 +31,25 @@ Personal stash of links and tools I actually use.
 - [@DeezLoadApp](https://t.me/DeezLoadApp)
 - [@MegaSaverBot](https://t.me/MegaSaverBot)
 
-## Mine
+## Projects
 
-- Shroudmoa/words
-- ava
-- royaleyes
-- mova
-- wallpaper
+- [WORDS](https://github.com/Shroudmoa/WORDS) - Cyberpunk terminal typewriter, clock, countdown, and planner
+- [ava](https://github.com/Shroudmoa/ava) - Linux REPL in Rust
+- [royaleyes](https://github.com/Shroudmoa/royaleyes) - ASCII eye that follows your cursor
+- [mova](https://github.com/Shroudmoa/mova) - Small survival arcade game for the terminal
+- [wallpapers](https://github.com/Shroudmoa/wallpapers) - Personal wallpaper collection
 
 ## Configs
 
-- nixos
-- linux
-- windows
+- [nixos](https://github.com/Shroudmoa/nixos) - Personal NixOS flake
+- [linux](https://github.com/Shroudmoa/linux) - Dotfiles for Alpine, Arch, Debian, and Fedora
+- [windows](https://github.com/Shroudmoa/windows) - Windows dotfiles
+- [wezterm-config](https://github.com/Shroudmoa/wezterm-config) - WezTerm config
+- [fum-config](https://github.com/Shroudmoa/fum-config) - fum config
+- [fish-config](https://github.com/Shroudmoa/fish-config) - Fish shell config
+- [fastfetch-config](https://github.com/Shroudmoa/fastfetch-config) - Fastfetch presets
+- [starship-config](https://github.com/Shroudmoa/starship-config) - Starship prompt themes
+- [tmux-config](https://github.com/Shroudmoa/tmux-config) - tmux config
+- [yazi-config](https://github.com/Shroudmoa/yazi-config) - Yazi file manager config
+- [lazygit-config](https://github.com/Shroudmoa/lazygit-config) - Lazygit config
+- [niri-dms-config](https://github.com/Shroudmoa/niri-dms-config) - Niri/DMS config
