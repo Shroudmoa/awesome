@@ -14,6 +14,10 @@ Things I use, build, and keep around.
 - [freeze](https://github.com/charmbracelet/freeze) - Generate images of code and terminal output
 - [presenterm](https://github.com/mfontanini/presenterm) - Terminal-based presentations
 - [aria2](https://github.com/aria2/aria2) - Lightweight download utility
+- [termscp](https://github.com/veeso/termscp) - Terminal file transfer client
+- [impala](https://github.com/pythops/impala) - TUI for managing Wi-Fi
+- [bluetuith](https://github.com/dhth/bluetuith) - TUI for managing Bluetooth
+- [navi](https://github.com/denisidoro/navi) - Interactive cheatsheet tool
 
 ## YouTube
 
