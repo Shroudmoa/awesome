@@ -9,6 +9,8 @@ Things I use, build, and keep around.
 
 ## Terminal
 
+- [csview](https://github.com/wfxr/csview) - CSV viewer for the terminal
+- [tuitube](https://github.com/erictran308/tuitube) - YouTube client for the terminal
 - [mirador](https://github.com/jchultarsky/mirador)
 - [rootle](https://github.com/rootledev/rootle) - Browse remote source control from the terminal
 - [freeze](https://github.com/charmbracelet/freeze) - Generate images of code and terminal output
