@@ -9,7 +9,7 @@ Things I use, build, and keep around.
 
 ## Terminal
 
-- [csview](https://github.com/wfxr/csview) - CSV viewer for the terminal
+- [visidata](https://github.com/saulpw/visidata) - Terminal spreadsheet and data explorer
 - [tuitube](https://github.com/erictran308/tuitube) - YouTube client for the terminal
 - [mirador](https://github.com/jchultarsky/mirador)
 - [rootle](https://github.com/rootledev/rootle) - Browse remote source control from the terminal
